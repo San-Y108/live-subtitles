@@ -1,0 +1,5 @@
+LiveSubtitles.app/
+transcripts/
+.DS_Store
+*.log
+.env
